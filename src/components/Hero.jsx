@@ -7,12 +7,12 @@ function Hero() {
             Agricultura más inteligente con{' '}
             <span className="text-primary">IA</span> al alcance de todos
           </h1>
-          <p className="text-lg sm:text-xl text-gray-600 mb-8 leading-relaxed max-w-3xl mx-auto">
+          <p className="text-lg sm:text-xl text-white mb-8 leading-relaxed max-w-3xl mx-auto">
             AgroMind combina inteligencia artificial, datos y asistencia guiada para ayudar a agricultores reales a producir más, gastar menos y anticipar riesgos.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
-            <button className="bg-primary text-white px-8 py-4 rounded-full hover:bg-white transition-all font-semibold text-lg shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 w-full sm:w-auto">
+            <button className="bg-primary text-gray-800 px-8 py-4 rounded-full hover:bg-white transition-all font-semibold text-lg shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 w-full sm:w-auto">
               Comenzar ahora
             </button>
 
