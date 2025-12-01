@@ -1,0 +1,79 @@
+@keyframes riseFromBottom {
+  0% {
+    transform: translateY(100vh);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Animaciones para las imágenes */
+.animate-rise-slow-1 {
+  animation: riseFromBottom 1s ease-out forwards;
+  animation-delay: 0.3s;
+  opacity: 0;
+}
+
+.animate-rise-slow-2 {
+  animation: riseFromBottom 1s ease-out forwards;
+  animation-delay: 0.6s;
+  opacity: 0;
+}
+
+.animate-rise-slow-3 {
+  animation: riseFromBottom 1s ease-out forwards;
+  animation-delay: 0.9s;
+  opacity: 0;
+}
+
+/* Animaciones para el contenido */
+.animate-rise-slow-4 {
+  animation: riseFromBottom 1s ease-out forwards;
+  animation-delay: 1.2s;
+  opacity: 0;
+}
+
+.animate-rise-slow-5 {
+  animation: riseFromBottom 1s ease-out forwards;
+  animation-delay: 1.5s;
+  opacity: 0;
+}
+
+.animate-rise-slow-6 {
+  animation: riseFromBottom 1s ease-out forwards;
+  animation-delay: 1.8s;
+  opacity: 0;
+}
+
+.animate-rise-slow-7 {
+  animation: riseFromBottom 1s ease-out forwards;
+  animation-delay: 2.1s;
+  opacity: 0;
+}
+
+.animate-rise-slow-8 {
+  animation: riseFromBottom 1s ease-out forwards;
+  animation-delay: 2.4s;
+  opacity: 0;
+}
+
+.animate-rise-slow-9 {
+  animation: riseFromBottom 1s ease-out forwards;
+  animation-delay: 2.7s;
+  opacity: 0;
+}
+
+.animate-rise-slow-1,
+.animate-rise-slow-2,
+.animate-rise-slow-3,
+.animate-rise-slow-4,
+.animate-rise-slow-5,
+.animate-rise-slow-6,
+.animate-rise-slow-7,
+.animate-rise-slow-8,
+.animate-rise-slow-9 {
+  animation-fill-mode: forwards;
+  animation-iteration-count: 1;
+}
