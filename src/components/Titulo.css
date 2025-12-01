@@ -1,70 +1,104 @@
-@keyframes riseFromBottom {
+/* Titulo.css */
+
+/* Keyframes básicos */
+@keyframes fadeIn {
   0% {
-    transform: translateY(100vh);
     opacity: 0;
   }
   100% {
-    transform: translateY(0);
     opacity: 1;
   }
 }
 
-/* Animaciones para las imágenes */
-.animate-rise-slow-1 {
-  animation: riseFromBottom 1s ease-out forwards;
-  animation-delay: 0.3s;
-  opacity: 0;
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
-.animate-rise-slow-2 {
-  animation: riseFromBottom 1s ease-out forwards;
-  animation-delay: 0.6s;
-  opacity: 0;
+@keyframes fadeInDown {
+  0% {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
-.animate-rise-slow-3 {
-  animation: riseFromBottom 1s ease-out forwards;
-  animation-delay: 0.9s;
-  opacity: 0;
+@keyframes bounce {
+  0%, 20%, 50%, 80%, 100% {
+    transform: translateY(0);
+  }
+  40% {
+    transform: translateY(-10px);
+  }
+  60% {
+    transform: translateY(-5px);
+  }
 }
 
-/* Animaciones para el contenido */
-.animate-rise-slow-4 {
-  animation: riseFromBottom 1s ease-out forwards;
-  animation-delay: 1.2s;
-  opacity: 0;
+/* Clases de utilidad para animaciones */
+.fade-in {
+  animation: fadeIn 0.8s ease-out forwards;
 }
 
-.animate-rise-slow-5 {
-  animation: riseFromBottom 1s ease-out forwards;
-  animation-delay: 1.5s;
-  opacity: 0;
+.fade-in-up {
+  animation: fadeInUp 0.8s ease-out forwards;
 }
 
-.animate-rise-slow-6 {
-  animation: riseFromBottom 1s ease-out forwards;
-  animation-delay: 1.8s;
-  opacity: 0;
+.fade-in-down {
+  animation: fadeInDown 0.8s ease-out forwards;
 }
 
-.animate-rise-slow-7 {
-  animation: riseFromBottom 1s ease-out forwards;
-  animation-delay: 2.1s;
-  opacity: 0;
+.animate-bounce {
+  animation: bounce 2s infinite;
 }
 
-.animate-rise-slow-8 {
-  animation: riseFromBottom 1s ease-out forwards;
-  animation-delay: 2.4s;
+/* Clases específicas para las capas de imágenes (si decides usarlas) */
+.image-layer-1 {
   opacity: 0;
+  animation: fadeIn 1s ease-out 0.3s forwards;
 }
 
-.animate-rise-slow-9 {
-  animation: riseFromBottom 1s ease-out forwards;
-  animation-delay: 2.7s;
+.image-layer-2 {
   opacity: 0;
+  animation: fadeIn 1s ease-out 0.6s forwards;
 }
 
+.image-layer-3 {
+  opacity: 0;
+  animation: fadeIn 1s ease-out 0.9s forwards;
+}
+
+/* Clases para contenido (si decides usarlas) */
+.content-title {
+  opacity: 0;
+  animation: fadeInUp 1s ease-out 1.2s forwards;
+}
+
+.content-description {
+  opacity: 0;
+  animation: fadeInUp 0.8s ease-out 1.5s forwards;
+}
+
+.content-buttons {
+  opacity: 0;
+  animation: fadeInUp 0.8s ease-out 1.8s forwards;
+}
+
+.content-stats {
+  opacity: 0;
+  animation: fadeInUp 0.6s ease-out 2.1s forwards;
+}
+
+/* Elimina estas clases si no las usas (son las que causaban conflicto) */
 .animate-rise-slow-1,
 .animate-rise-slow-2,
 .animate-rise-slow-3,
@@ -74,6 +108,99 @@
 .animate-rise-slow-7,
 .animate-rise-slow-8,
 .animate-rise-slow-9 {
-  animation-fill-mode: forwards;
-  animation-iteration-count: 1;
+  /* Se eliminan para evitar conflictos con transform inline */
 }
+
+/* Media queries para responsividad */
+@media (max-width: 768px) {
+  .content-title {
+    animation: fadeInUp 0.8s ease-out 1s forwards;
+  }
+  
+  .content-description {
+    animation: fadeInUp 0.6s ease-out 1.2s forwards;
+  }
+  
+  .content-buttons {
+    animation: fadeInUp 0.6s ease-out 1.4s forwards;
+  }
+  
+  .content-stats {
+    animation: fadeInUp 0.5s ease-out 1.6s forwards;
+  }
+}
+
+/* Efectos de hover para interactividad */
+.hover-lift {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hover-lift:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Efecto de pulso sutil para llamados a la acción */
+@keyframes pulse-subtle {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.8;
+  }
+}
+
+.pulse-subtle {
+  animation: pulse-subtle 2s infinite;
+}
+
+/* Scroll suave para toda la sección */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Optimización de rendimiento para animaciones */
+@media (prefers-reduced-motion: reduce) {
+  .fade-in,
+  .fade-in-up,
+  .fade-in-down,
+  .animate-bounce,
+  .image-layer-1,
+  .image-layer-2,
+  .image-layer-3,
+  .content-title,
+  .content-description,
+  .content-buttons,
+  .content-stats,
+  .pulse-subtle {
+    animation: none !important;
+    transition: none !important;
+    opacity: 1 !important;
+  }
+}
+
+/* Estilos para las imágenes asegurando buen rendering */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Mejora de rendimiento para transformaciones */
+.will-change-transform {
+  will-change: transform;
+}
+
+/* Clases para debug (quitar en producción) */
+.debug-border {
+  border: 1px solid red !important;
+}
+
+.debug-border-2 {
+  border: 1px solid blue !important;
+}
+
+.debug-border-3 {
+  border: 1px solid green !important;
+}
+
