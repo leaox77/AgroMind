@@ -3,7 +3,7 @@ import { useState, useEffect } from "react";
 import logo from '../assets/logo.png';
 
 function Identity() {
-  const lemaTexto = "Cultiva con inteligencia.";
+  const lemaTexto = "Desarrollo y producción inteligente";
   const [lema, setLema] = useState("");
 
   useEffect(() => {
@@ -88,8 +88,7 @@ function Identity() {
             <h3 className="text-3xl font-bold text-secondary">Misión</h3>
           </div>
           <p className="text-text-dark leading-relaxed mb-4 text-xl italic border-l-4 border-accent pl-4">
-            "Impulsar la productividad agrícola mediante inteligencia artificial, 
-            ofreciendo soluciones inteligentes accesibles para agricultores de todo tamaño."
+            "Prestamos servicios tecnológicos para una producción agrícola inteligente y sostenible en el sector de cereales."
           </p>
         </motion.div>
 
@@ -109,8 +108,7 @@ function Identity() {
             <h3 className="text-3xl font-bold text-secondary">Visión</h3>
           </div>
           <p className="text-text-dark leading-relaxed mb-4 text-xl italic border-l-4 border-secondary pl-4">
-            "Convertirnos en la plataforma agrícola inteligente líder en Latinoamérica, 
-            integrando conocimiento, innovación y sostenibilidad."
+            "Ser la plataforma agrícola inteligente referente en Latinoamérica, integrando tecnología, sostenibilidad e innovación continua."
           </p>
         </motion.div>
       </div>
